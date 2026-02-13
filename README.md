@@ -2,7 +2,7 @@
 
 ### Aloha 🤙 Klahowya Tillicum 💙🌲💚
 
-🚀 Senior Software Engineer | Entrepreneur | GIS & AI Enthusiast | Educator
+🚀 Senior Software Architect | Entrepreneur | GIS & AI Enthusiast | Educator
 
 With over 25 years of experience in software engineering, web development, and digital entrepreneurship, I specialize in building scalable, high-performance applications with JavaScript, React, Node.js, GIS, and AI. My work spans observability, operational effectiveness, and capability maturity modeling, ensuring that teams and systems evolve for long-term success.
 
