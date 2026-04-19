@@ -10,7 +10,7 @@ I am a **Fractional CTO and Architect** based in Seattle, thinking from the Sali
 
 ---
 
-## 🌿 Active Projects (The Reservoir)
+## Active Projects (The Reservoir)
 
 I am currently building tools that prioritize longevity and carbon efficiency.
 
@@ -19,7 +19,7 @@ I am currently building tools that prioritize longevity and carbon efficiency.
 * **[Rendition](https://github.com/ivanoats/rendition)**: A high-performance media CDN built in Rust, focused on sustainable infrastructure at the edge.
 * **[speed-and-position](https://github.com/ivanoats/speed-and-position)**: What begun as a vacation project is now heading towards Sailing telemetry, NMEA data processing, and PostGIS-driven maritime mapping.
 
-## 🏗️ Craft at Scale
+## Craft at Scale
 
 In my current "day job" as a **Senior Solutions Architect at lululemon**, I work on:
 
@@ -27,7 +27,7 @@ In my current "day job" as a **Senior Solutions Architect at lululemon**, I work
 * Headless CMS architecture and large-scale Design Systems.
 * Performance, observability, and carbon-aware architecture.
 
-## ⚓ The Physical World
+## The Physical World
 
 My technical perspective is shaped by 30 years on the water and in the air.
 
@@ -35,7 +35,7 @@ My technical perspective is shaped by 30 years on the water and in the air.
 * **Aerial:** FAA Part 107 certified drone pilot specializing in geospatial mapping.
 * **Audio:** Exploring the mandolin and the intersection of music and code.
 
-## 🛠️ Foundational Stack
+## Foundational Stack
 
 **Languages:** Rust, TypeScript, Node.js, SQL (PostGIS).  
 **Systems:** Headless CMS, Design Systems, GIS, Sustainable Architecture.  
@@ -43,11 +43,11 @@ My technical perspective is shaped by 30 years on the water and in the air.
 
 ---
 
-### 📥 Get in touch
+### Get in touch
 I am moving toward a fractional CTO practice. If you are a founder building sustainable infrastructure or mission-driven platforms:
 
 * **Email:** [See my site for contact info](https://ivanstorck.com)
-* **LinkedIn:** [ivanstorck](https://www.linkedin.com/in/ivanstorck/)
-* **BlueSky:** [@ivanoats.bsky.social](https://bsky.app/profile/ivanoats.bsky.social)
+* **LinkedIn:** [ivanoats](https://www.linkedin.com/in/ivanoats/)
+* **BlueSky:** [https://bsky.app/profile/ivanstorck.com](https://bsky.app/profile/ivanstorck.com)
 
 *"Sustainable" isn't just about the environment—it's about building systems that survive the cycle.*
