@@ -43,6 +43,14 @@ I've been building on the web for about 30 years. In 2004 I started Sustainable 
 
 Off the clock I sail Puget Sound and race paddleboards. I also fly a drone over the Salish Sea for mapping (Part 107 licensed, so the FAA and I are cool).
 
+## Craft at scale
+
+By day I'm an architect for a global retailer. My work there covers:
+
+- Global brand tech and digital asset management, with AI built into the process.
+- Headless CMS architecture and large-scale design systems.
+- Performance, observability and carbon-aware architecture.
+
 ## Say hi
 
 Pull requests welcome, especially if you spot a ferry I missed. You can also find me on [Bluesky](https://bsky.app/profile/ivanstorck.com) or [LinkedIn](https://www.linkedin.com/in/ivanoats/).
